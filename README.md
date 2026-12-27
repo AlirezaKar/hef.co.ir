@@ -8,6 +8,8 @@ Persian Django portal for viewing pre-generated trading history `.htm` files.
 
 [Watch the walkthrough (MP4)](docs/preview/walkthrough.mp4?raw=true) to see the Persian portal, the signed-in account list, and a sample daily history report.
 
+https://github.com/user-attachments/assets/4e38fec8-02f0-43cb-b937-6771bb8e0d1d
+
 | Landing page | Trading accounts | Daily report |
 | --- | --- | --- |
 | ![Persian HEF History Portal landing page](docs/preview/landing.png) | ![Signed-in portfolio with a fictional trading account](docs/preview/trading-accounts.png) | ![Daily report with fictional trading data](docs/preview/daily-report.png) |
